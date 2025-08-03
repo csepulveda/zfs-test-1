@@ -1,0 +1,15 @@
+>>> SEQUENTIAL_WRITE:
+  WRITE: bw=23.0MiB/s (24.2MB/s), 23.0MiB/s-23.0MiB/s (24.2MB/s-24.2MB/s), io=1383MiB (1451MB), run=60023-60023msec
+
+>>> SEQUENTIAL_READ:
+   READ: bw=174MiB/s (182MB/s), 174MiB/s-174MiB/s (182MB/s-182MB/s), io=10.2GiB (10.9GB), run=60004-60004msec
+
+>>> RANDOM_WRITE:
+  WRITE: bw=1370KiB/s (1402kB/s), 1370KiB/s-1370KiB/s (1402kB/s-1402kB/s), io=81.0MiB (84.9MB), run=60544-60544msec
+
+>>> RANDOM_READ:
+   READ: bw=49.0MiB/s (51.4MB/s), 49.0MiB/s-49.0MiB/s (51.4MB/s-51.4MB/s), io=2939MiB (3082MB), run=60008-60008msec
+
+>>> MIXED_RW:
+   READ: bw=1930KiB/s (1976kB/s), 1930KiB/s-1930KiB/s (1976kB/s-1976kB/s), io=113MiB (119MB), run=60173-60173msec
+  WRITE: bw=848KiB/s (869kB/s), 848KiB/s-848KiB/s (869kB/s-869kB/s), io=49.8MiB (52.3MB), run=60173-60173msec
